@@ -10,6 +10,13 @@
 
 如果你喜欢那种“打开软件以后，不只是选歌，而是在进入一个属于自己的听歌空间”的播放器，那么这个项目的方向就是朝这个目标去做的。
 
+<img width="1296" height="729" alt="image" src="https://github.com/user-attachments/assets/7737aee7-128b-49c1-a8ab-2ac486a31dfd" />
+<img width="1296" height="729" alt="image" src="https://github.com/user-attachments/assets/0d571e27-8cb2-4dd9-84bc-eab2d8e34435" />
+<img width="1296" height="729" alt="image" src="https://github.com/user-attachments/assets/80ccb5e7-d186-4007-902d-2c129e87801c" />
+<img width="1296" height="729" alt="image" src="https://github.com/user-attachments/assets/687461cf-8c00-45b7-ab5a-9ba5118260c9" />
+<img width="1296" height="729" alt="image" src="https://github.com/user-attachments/assets/b519981f-9c87-45a4-a3eb-118df95c1130" />
+
+
 ---
 
 ## 这是什么软件？
